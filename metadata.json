@@ -1,0 +1,5 @@
+{
+  "name": "TTS Flow Formatter",
+  "description": "An AI-powered tool that rewrites raw text into natural, rhythmically optimized scripts specifically designed for Text-to-Speech engines.",
+  "requestFramePermissions": []
+}
